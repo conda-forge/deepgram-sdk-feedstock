@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: deepgram-sdk
-  version: "7.21.0"
+  version: "7.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: ba28d12c5cc2d7ee88be86815ab28ce351eaa2f116d1fe47b1feb5747f7dbbc7
+  sha256: 43378019b96b865e497268302a86c160c9dd7d373f311dbc20cbbf449707e20e
 
 build:
   number: 0
